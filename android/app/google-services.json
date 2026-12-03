@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85498620620",
+    "project_id": "petpal-220c9",
+    "storage_bucket": "petpal-220c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85498620620:android:693306aa155f13c9b8b069",
+        "android_client_info": {
+          "package_name": "com.example.petpal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnq3MX9G1FuWiwIk5vyL5fRJBR0aROGyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
